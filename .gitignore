@@ -1,0 +1,16 @@
+# Установленные библиотеки
+node_modules/
+
+# Локальные переменные окружения и API-ключи
+.env
+.env.*
+!.env.example
+
+# Журналы ошибок
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Служебные файлы операционной системы
+.DS_Store
+Thumbs.db
